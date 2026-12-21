@@ -1,2 +1,2 @@
 # my-first-projects
-My beginner programming projects using HTML, CSS, JavaScript
+My beginner programming projects using HTML, CSS, Js
