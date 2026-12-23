@@ -2,6 +2,7 @@
 
 A simple calculator built with HTML, CSS and JavaScript.
 
+
 ## Features
 - Add, subtract, multiply and divide
 - Percentages and decimals
